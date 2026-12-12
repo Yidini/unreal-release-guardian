@@ -1,0 +1,9 @@
+{
+  "tests": [
+    {"fullTestPath": "Harbor.Dock.Board", "state": "Fail", "errors": 1},
+    {"fullTestPath": "Harbor.Dock.Exit", "state": "Success", "duration": 0.4},
+    {"fullTestPath": "Harbor.Sailing.Rejoin", "state": "Success", "duration": 5},
+    {"fullTestPath": "Harbor.Sailing.Steer", "state": "Skipped"},
+    {"fullTestPath": "Harbor.Storage.Load", "state": "Success", "warnings": 2}
+  ]
+}
